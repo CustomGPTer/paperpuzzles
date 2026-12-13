@@ -12,6 +12,18 @@
 
 PaperPuzzles is the puzzle page from your newspaper, on your phone: thirty kinds of puzzle and 104,400 of them built in, with a daily edition, challenges, guided practice and printable booklets. No internet permission and no adverts.
 
+### Puzzles
+
+- **Thirty types:** Number, word and logic puzzles.
+- **104,400 puzzles:** Built in, at every difficulty.
+- **Puzzle codes:** Share a puzzle with a friend.
+
+### Extras
+
+- **Daily edition:** Plus weekly and monthly challenges.
+- **Print booklets:** A4 PDFs for pencil and paper.
+- **Themes:** Newspaper, light, dark, sepia and high contrast.
+
 ## Download the PaperPuzzles APK
 
 - **Official download:** [torusapps.com/paperpuzzles](https://torusapps.com/paperpuzzles/), with the app's screens, release notes and privacy X-ray.
